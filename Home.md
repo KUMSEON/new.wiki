@@ -1,1 +1,1 @@
-Welcome to the new wiki!
+경한이와 함께 연습 중
